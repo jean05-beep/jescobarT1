@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jescobarT1.Views.Formulario"
+             Title="Formulario">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Label Text="Formulario de registro de estudiantes"
+                   FontAttributes="Bold"
+                   FontSize="20"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Identificación:" />
+            <Entry x:Name="entryIdentificacion"
+                   Keyboard="Numeric"
+                   Placeholder="Ingrese solo números"
+                   TextChanged="OnOnlyNumbers"/>
+
+            <Label Text="Nombre:" />
+            <Entry x:Name="entryNombre"
+                   Placeholder="Ingrese solo letras"
+                   TextChanged="OnOnlyLetters"/>
+
+            <Label Text="Apellido:" />
+            <Entry x:Name="entryApellido"
+                   Placeholder="Ingrese solo letras"
+                   TextChanged="OnOnlyLetters"/>
+
+            <Label Text="Teléfono:" />
+            <Entry x:Name="entryTelefono"
+                   Keyboard="Numeric"
+                   Placeholder="Ingrese solo números"
+                   TextChanged="OnOnlyNumbers"/>
+
+            <Label Text="Correo personal:" />
+            <Entry x:Name="entryCorreo"
+                   Placeholder="Ingrese su correo"
+                   Keyboard="Email" />
+
+            <Label Text="Confirmar correo personal:" />
+            <Entry x:Name="entryCorreoConfirmacion"
+                   Placeholder="Repita su correo"
+                   Keyboard="Email" />
+
+            <Label Text="Carrera:" />
+            <Picker x:Name="pickerCarrera" Title="Seleccione una carrera">
+                <Picker.Items>
+                    <x:String>Ingeniería en Sistemas</x:String>
+                    <x:String>Ingeniería Industrial</x:String>
+                    <x:String>Administración</x:String>
+                    <x:String>Contabilidad</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Modalidad:" />
+            <Picker x:Name="pickerModalidad" Title="Seleccione modalidad">
+                <Picker.Items>
+                    <x:String>Presencial</x:String>
+                    <x:String>En línea</x:String>
+                    <x:String>Híbrida</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Campus:" />
+            <Picker x:Name="pickerCampus" Title="Seleccione campus">
+                <Picker.Items>
+                    <x:String>Norte</x:String>
+                    <x:String>Colon</x:String>
+                    <x:String>Sur</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button Text="Guardar y Exportar"
+                    x:Name="btnGuardar"
+                    TextColor="White"
+                    Clicked="btnGuardar_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
